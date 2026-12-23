@@ -1,6 +1,6 @@
 # RustTrans
 
-Ứng dụng máy tính giúp tách phụ đề có sẵn trên hình, dịch, lồng tiếng và xuất video. Bước nhận dạng chữ và tạo giọng đọc chạy ngay trên máy của bạn. Có bản cho Windows và Ubuntu.
+Ứng dụng máy tính giúp tải video từ link, tách phụ đề có sẵn trên hình, dịch, lồng tiếng và xuất video. Bước nhận dạng chữ và tạo giọng đọc chạy ngay trên máy của bạn. Có bản cho Windows và Ubuntu.
 
 ![Màn hình chỉnh sửa của RustTrans](docs/editor.webp)
 
@@ -23,6 +23,25 @@ Các mục không ghi chú đã có trong bản 0.2.5.
 >
 > 🔜 **Bản sau:** đã làm trong bản đang phát triển, chưa có trong bản 0.2.5.
 
+### 🔗 Tải video từ link
+
+Dán link là có video để làm, không cần tải bằng công cụ khác.
+
+**Bilibili**
+- Nhận link `bilibili.com/video` và link rút gọn `b23.tv` của video công khai.
+- Tải xong mở luôn trong trình chỉnh sửa, hoặc đưa thẳng vào hàng đợi **Tự động**.
+- 🔜 Dán nhiều link một lần, mỗi dòng một link. Link trùng được tự bỏ qua.
+
+**Phim bộ TikTok (Series Movie)** 🔜
+- Dán link một tập bất kỳ, RustTrans lấy danh sách các tập của cả bộ.
+- Chọn từng tập hoặc thêm tất cả vào hàng đợi OCR.
+- Lấy bản có độ phân giải cao nhất mà tài khoản TikTok của bạn xem được.
+- Vẽ vùng phụ đề trên một tập rồi áp dụng cho các tập còn lại.
+- Tập nào tải lỗi thì bấm thêm lần nữa để thử lại các tập còn thiếu.
+- TikTok có thể yêu cầu đăng nhập trong cửa sổ Chrome hoặc Edge riêng.
+
+Chỉ tải nội dung bạn có quyền sử dụng.
+
 ### ⚡ Tự động xử lý hàng loạt
 
 Thêm nhiều video, cài đặt một lần rồi bấm **Bắt đầu**. RustTrans tự chạy theo thứ tự:
@@ -38,7 +57,6 @@ Thêm nhiều video, cài đặt một lần rồi bấm **Bắt đầu**. RustT
 - Xuất đủ các tập rồi tự nối thành một phim theo số thứ tự, vẫn giữ từng tệp riêng.
 - 🔜 Bật hoặc tắt từng bước, ví dụ chỉ OCR và dịch để lấy SRT.
 - 🔜 Tự tìm vùng phụ đề của từng video.
-- 🔜 Dán danh sách nhiều link Bilibili, hoặc lấy cả phim bộ TikTok từ link một tập.
 - 🔜 Lưu mẫu cài đặt để dùng lại.
 - 🔜 Tạo báo cáo các câu có chữ lạ để bạn kiểm tra lại.
 
