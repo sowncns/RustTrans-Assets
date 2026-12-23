@@ -15,6 +15,29 @@
 
 Bản hiện tại là **0.2.5**. Xem các bản khác trong [Releases](https://github.com/sowncns/RustTrans-Assets/releases). Website và bảng giá: [rust.igourmet.io.vn](https://rust.igourmet.io.vn/).
 
+## 🎥 Video hướng dẫn
+
+Mỗi video dài 16 giây, có giọng đọc. Bấm vào hình để xem. Video quay trên bản đang phát triển nên vài nút có thể khác bản 0.2.5.
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-0.mp4"><img src="docs/anh/step-0.webp" alt="Tách phụ đề (OCR)"></a><br><b>▶ Tách phụ đề (OCR)</b></td>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-1.mp4"><img src="docs/anh/step-1.webp" alt="Dịch phụ đề"></a><br><b>▶ Dịch phụ đề</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-2.mp4"><img src="docs/anh/step-2.webp" alt="Lồng tiếng Việt"></a><br><b>▶ Lồng tiếng Việt</b></td>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-3.mp4"><img src="docs/anh/step-3.webp" alt="Kiểm tra và xuất video"></a><br><b>▶ Kiểm tra và xuất video</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-7.mp4"><img src="docs/anh/step-7.webp" alt="Tải video Bilibili"></a><br><b>▶ Tải video Bilibili</b></td>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-4.mp4"><img src="docs/anh/step-4.webp" alt="Phim bộ TikTok 🔜"></a><br><b>▶ Phim bộ TikTok 🔜</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-5.mp4"><img src="docs/anh/step-5.webp" alt="Đăng TikTok 🧪"></a><br><b>▶ Đăng TikTok 🧪</b></td>
+<td width="50%" align="center"><a href="https://rust.igourmet.io.vn/demo-6.mp4"><img src="docs/anh/step-6.webp" alt="Đăng YouTube 🧪"></a><br><b>▶ Đăng YouTube 🧪</b></td>
+</tr>
+</table>
+
 ## Chức năng nổi bật
 
 Các mục không ghi chú đã có trong bản 0.2.5.
@@ -28,11 +51,21 @@ Các mục không ghi chú đã có trong bản 0.2.5.
 Dán link là có video để làm, không cần tải bằng công cụ khác.
 
 **Bilibili**
+
+![Hướng dẫn: Tải video Bilibili](docs/huong-dan/bilibili.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-7.mp4)
+
 - Nhận link `bilibili.com/video` và link rút gọn `b23.tv` của video công khai.
 - Tải xong mở luôn trong trình chỉnh sửa, hoặc đưa thẳng vào hàng đợi **Tự động**.
 - 🔜 Dán nhiều link một lần, mỗi dòng một link. Link trùng được tự bỏ qua.
 
 **Phim bộ TikTok (Series Movie)** 🔜
+
+![Hướng dẫn: Phim bộ TikTok 🔜](docs/huong-dan/phim-bo-tiktok.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-4.mp4)
+
 - Dán link một tập bất kỳ, RustTrans lấy danh sách các tập của cả bộ.
 - Chọn từng tập hoặc thêm tất cả vào hàng đợi OCR.
 - Lấy bản có độ phân giải cao nhất mà tài khoản TikTok của bạn xem được.
@@ -47,6 +80,10 @@ Chỉ tải nội dung bạn có quyền sử dụng.
 Thêm nhiều video, cài đặt một lần rồi bấm **Bắt đầu**. RustTrans tự chạy theo thứ tự:
 
 **OCR → Dịch → Lồng tiếng → Xuất video**
+
+![Màn hình Tự động với danh sách nhiều tập](docs/anh/tu-dong.webp)
+
+*Giao diện của bản sắp tới, dùng tên video ví dụ. Bản 0.2.5 có bố cục khác.*
 
 - Thêm video từ máy hoặc từ link Bilibili.
 - Dùng chung một vùng phụ đề cho cả danh sách, hoặc vẽ vùng riêng cho từng video.
@@ -73,9 +110,25 @@ Thêm nhiều video, cài đặt một lần rồi bấm **Bắt đầu**. RustT
 | Hẹn giờ | Tải lên trước ở chế độ riêng tư, YouTube tự công khai đúng giờ | 🔜 Phải để máy và RustTrans chạy đến giờ đăng |
 | Tự đăng từ hàng đợi | 🔜 Tự tải lên hoặc hẹn giờ sau khi xuất từng video | Chưa có |
 
+**Đăng YouTube**
+
+![Hướng dẫn: Đăng YouTube 🧪](docs/huong-dan/dang-youtube.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-6.mp4)
+
+**Đăng TikTok**
+
+![Hướng dẫn: Đăng TikTok 🧪](docs/huong-dan/dang-tiktok.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-5.mp4)
+
 Nếu mạng bị ngắt khi đang tải lên YouTube, bạn có thể tiếp tục phiên đang dở. Xem các hạn chế ở mục [Chức năng còn hoàn thiện](#chức-năng-còn-hoàn-thiện).
 
 ### 🔍 Tách phụ đề từ hình (OCR)
+
+![Hướng dẫn: Tách phụ đề (OCR)](docs/huong-dan/ocr.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-0.mp4)
 
 - Đọc chữ tiếng Trung, Nhật, Việt và Anh rồi ghép thành câu có mốc thời gian.
 - Tự dùng GPU nếu máy hỗ trợ, nếu không thì chạy bằng CPU.
@@ -85,6 +138,10 @@ Nếu mạng bị ngắt khi đang tải lên YouTube, bạn có thể tiếp t�
 - 🔜 Lọc chữ ở mép hình như logo, tên kênh và xóa chữ lạ.
 
 ### 🌐 Dịch phụ đề
+
+![Hướng dẫn: Dịch phụ đề](docs/huong-dan/dich.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-1.mp4)
 
 - Dùng AI RustTrans, không cần khóa API. Hoặc dùng Google Translate và khóa riêng của Gemini, OpenAI, DeepSeek, Claude.
 - Nối với Ollama để dịch bằng mô hình trên máy.
@@ -96,6 +153,10 @@ Nếu mạng bị ngắt khi đang tải lên YouTube, bạn có thể tiếp t�
 - 🔜 Dịch Trung sang Việt trên máy bằng mô hình tải sẵn.
 
 ### 🎙️ Lồng tiếng
+
+![Hướng dẫn: Lồng tiếng Việt](docs/huong-dan/long-tieng.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-2.mp4)
 
 - Kho có 56 giọng, gồm 31 giọng Piper và 25 giọng VieNeu, có tiếng Việt, Anh và Trung.
 - Nghe thử, chỉnh tốc độ đọc, cân bằng giọng lồng tiếng với tiếng gốc.
@@ -124,6 +185,10 @@ Nếu mạng bị ngắt khi đang tải lên YouTube, bạn có thể tiếp t�
 | Ctrl + S | Lưu dự án |
 
 ### 🎬 Xuất video và âm thanh
+
+![Hướng dẫn: Kiểm tra và xuất video](docs/huong-dan/xuat-video.webp)
+
+[▶ Xem video có tiếng](https://rust.igourmet.io.vn/demo-3.mp4)
 
 - Xuất MP4, MOV hoặc MKV, mã hóa H.264 hoặc HEVC.
 - Chọn độ phân giải, FPS và chất lượng. Ưu tiên mã hóa bằng GPU để xuất nhanh hơn.
